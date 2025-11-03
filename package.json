@@ -1,0 +1,17 @@
+
+{
+  "name": "exchange-rate-api",
+  "version": "1.0.0",
+  "description": "API de taux de change avec Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["api", "exchange-rate", "currency"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
